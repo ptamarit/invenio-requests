@@ -25,7 +25,7 @@ requests = WebpackThemeBundle(
             },
             dependencies={
                 "semantic-ui-css": "^2.5.0",
-                "semantic-ui-react": "^3.0.0-beta.2",
+                "semantic-ui-react": "npm:react-fomantic-ui@^3.0.0",
                 "@hugerte/hugerte-react": "^2.0.2",
                 "hugerte": "^1.0.10",
                 "axios": "^1.7.7",
